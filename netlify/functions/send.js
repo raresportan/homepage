@@ -1,6 +1,3 @@
-require("encoding");
-const { default: fetch } = require("node-fetch"); //See https://github.com/bitinn/node-fetch/issues/450
-
 // Based on https://github.com/dennishagemeier/d-hagemeier/blob/master/functions/send/send.js
 // See https://www.d-hagemeier.com/en/articles/cookie-free-google-analytics/
 exports.handler = async (event) => {
