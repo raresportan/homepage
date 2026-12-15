@@ -1,0 +1,4 @@
+# Pass Murmur analytics through this domain: workers.dev seems to be blocked in some
+# countries. Only these two paths, so the Murmur dashboard isn't exposed here.
+/murmur/script.js  https://murmur.rapo.workers.dev/script.js  200
+/murmur/api/event  https://murmur.rapo.workers.dev/api/event  200
